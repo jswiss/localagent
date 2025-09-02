@@ -1,0 +1,23 @@
+[project]
+name = "localagent"
+version = "0.1.0"
+description = "A repo-specific coding assistant that runs locally using the Gemma2 2B model via Ollama."
+readme = "README.md"
+requires-python = ">=3.11.1"
+dependencies = [
+    "ollama>=0.4.0",
+    "click>=8.1.0",
+    "rich>=13.0.0",
+    "pathspec>=0.12.0",
+    "gitignore-parser>=0.1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[project.scripts]
+localagent = "localagent.cli:cli"
